@@ -15,3 +15,5 @@
 ## mkdocs output
 /site
 /.phpbench/
+
+!buildTools
