@@ -17,3 +17,5 @@
 /.phpbench/
 
 !buildTools
+
+!.woodpecker
